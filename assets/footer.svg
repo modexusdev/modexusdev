@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="87" viewBox="0 0 640 87" role="img" aria-labelledby="title desc">
+  <title id="title">Build. Break. Understand. Repeat.</title>
+  <desc id="desc">Profile motto.</desc>
+  <defs>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+  </defs>
+  <g font-family="SFMono-Regular, Consolas, Liberation Mono, monospace">
+<rect x="1" y="1" width="638" height="85" rx="16" fill="#090d16" stroke="#30384a"/>
+<path d="M24 23H616" stroke="#30384a"/>
+<circle r="2.8" fill="#67e8f9" filter="url(#glow)">
+  <animateMotion path="M24 23H616" dur="5.8s" repeatCount="indefinite"/>
+</circle>
+<text x="320" y="61" font-size="20" fill="#dce5f3" text-anchor="middle" letter-spacing="1">Build. Break. Understand. Repeat.</text>
+<path d="M546 62h13" stroke="#a78bfa" stroke-width="2"><animate attributeName="opacity" values="1;0;1" keyTimes="0;.52;1" calcMode="discrete" dur="1.12s" repeatCount="indefinite"/></path>
+  </g>
+</svg>

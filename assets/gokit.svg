@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="232" height="192" viewBox="0 0 232 192" role="img" aria-labelledby="title desc">
+  <title id="title">gokit</title>
+  <desc id="desc">Go helpers for HTTP, logging, configuration, and input validation.</desc>
+  <defs>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+<radialGradient id="ambient" cx="2%" cy="2%" r="86%">
+      <stop stop-color="#67e8f9" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#67e8f9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g font-family="SFMono-Regular, Consolas, Liberation Mono, monospace">
+<rect x="1" y="1" width="230" height="190" rx="13" fill="#111522" stroke="#37364d"/>
+<rect x="2" y="2" width="228" height="188" rx="12" fill="url(#ambient)"/>
+<g transform="translate(17 18)"><g color="#67e8f9"><path d="M1 11h10m-8 5h6M0 21h8" stroke="currentColor" stroke-width="1.6"/><text x="9" y="27" fill="currentColor" font-size="29" font-weight="bold" font-style="italic">Go</text><animateTransform attributeName="transform" type="translate" values="0 0;4 0;0 0" dur="2.7s" repeatCount="indefinite"/></g></g>
+<text x="17" y="77" font-size="23" fill="#dce5f3" font-weight="bold">gokit</text>
+<text x="17" y="105" font-size="13.2" fill="#94a3b8" >Go helpers for HTTP,</text><text x="17" y="124" font-size="13.2" fill="#94a3b8" >logging, configuration,</text><text x="17" y="143" font-size="13.2" fill="#94a3b8" >and input validation.</text>
+<text x="17" y="171" font-size="13" fill="#67e8f9" >GO LIBRARY</text>
+<text x="212" y="171" font-size="14" fill="#67e8f9" text-anchor="end">↗</text>
+  </g>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="323" viewBox="0 0 640 323" role="img" aria-labelledby="title desc">
+  <title id="title">MODExUS</title>
+  <desc id="desc">Terminal prompt modexus@arch ~. Initialize profile. Engineering meets Security. System online.</desc>
+  <defs>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+<radialGradient id="ambient" cx="92%" cy="2%" r="86%">
+      <stop stop-color="#a78bfa" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+<linearGradient id="wordmark"><stop stop-color="#c9bafa"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<linearGradient id="scan" x1="0" x2="0" y1="0" y2="1" gradientUnits="objectBoundingBox">
+  <stop stop-color="#a78bfa" stop-opacity="0"/><stop offset="1" stop-color="#a78bfa" stop-opacity=".11"/>
+</linearGradient>
+<clipPath id="bounds"><rect x="2" y="2" width="636" height="319" rx="15"/></clipPath>
+<clipPath id="type"><rect x="35" y="218" width="360" height="30">
+  <animate attributeName="width" calcMode="discrete" values="0.0;12.8;25.6;38.4;51.2;64.0;76.8;89.6;102.4;115.2;128.0;140.8;153.6;166.4;179.2;192.0;204.8;217.6;230.4;243.2;256.0;268.8;281.6;294.4;307.2;320.0;332.8;345.6;345.6" keyTimes="0.0000;0.0154;0.0308;0.0462;0.0615;0.0769;0.0923;0.1077;0.1231;0.1385;0.1538;0.1692;0.1846;0.2000;0.2154;0.2308;0.2462;0.2615;0.2769;0.2923;0.3077;0.3231;0.3385;0.3538;0.3692;0.3846;0.4000;0.4154;1" dur="7.8s" repeatCount="indefinite"/>
+</rect></clipPath>
+  </defs>
+  <g font-family="SFMono-Regular, Consolas, Liberation Mono, monospace">
+<rect x="1" y="1" width="638" height="321" rx="16" fill="#111522" stroke="#30384a"/>
+<rect x="2" y="2" width="636" height="319" rx="15" fill="url(#ambient)"/>
+<g fill-opacity=".95">
+  <circle cx="39" cy="43" r="4" fill="#fa777e"/><circle cx="60" cy="43" r="4" fill="#f0ca69"/><circle cx="81" cy="43" r="4" fill="#4ade80"/>
+</g>
+<text x="109" y="49" font-size="18" fill="#94a3b8" >modexus@arch ~</text>
+<text x="34" y="112" font-size="21" fill="#4ade80" >$ initialize --profile</text>
+<g clip-path="url(#bounds)"><g>
+  <rect x="2" y="-36" width="636" height="34" fill="url(#scan)"/>
+  <path d="M2 0H638" stroke="#a78bfa" stroke-opacity=".65"/>
+  <animateTransform attributeName="transform" type="translate" from="0 58" to="0 320" dur="6.4s" repeatCount="indefinite"/>
+</g></g>
+<text x="32" y="183" font-size="63" fill="url(#wordmark)" font-weight="700" letter-spacing="5">MODExUS</text>
+<rect x="336" y="181" width="32" height="4" rx="1.5" fill="#a78bfa"><animate attributeName="opacity" values="1;0;1" keyTimes="0;.52;1" calcMode="discrete" dur="1.12s" repeatCount="indefinite"/></rect>
+<g clip-path="url(#type)"><text x="35" y="239" font-size="21" fill="#67e8f9" textLength="345.6" lengthAdjust="spacingAndGlyphs">Engineering meets Security.</text></g>
+<circle cx="39" cy="280" r="4" fill="#4ade80" filter="url(#glow)"><animate attributeName="opacity" values="1;.42;1" dur="2.6s" repeatCount="indefinite"/></circle>
+<text x="53" y="286" font-size="15" fill="#4ade80" letter-spacing="1">SYSTEM ONLINE</text>
+<text x="257" y="286" font-size="15" fill="#94a3b8" letter-spacing="1">ARCH LINUX / x86_64</text>
+  </g>
+</svg>
