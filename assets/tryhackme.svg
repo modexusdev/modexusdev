@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="340" viewBox="0 0 640 340" role="img" aria-labelledby="title desc">
+  <title id="title">TryHackMe</title>
+  <desc id="desc">Active Learning Platform. Cybersecurity and Ethical Hacking. Training in progress. Open TryHackMe.</desc>
+  <defs>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+<radialGradient id="radar-field" cx="50%" cy="50%" r="86%">
+      <stop stop-color="#4ade80" stop-opacity=".11"/>
+      <stop offset="1" stop-color="#4ade80" stop-opacity="0"/>
+    </radialGradient>
+<radialGradient id="beam"><stop stop-color="#4ade80" stop-opacity=".06"/><stop offset="1" stop-color="#4ade80" stop-opacity=".32"/></radialGradient>
+  </defs>
+  <g font-family="SFMono-Regular, Consolas, Liberation Mono, monospace">
+<path d="M1 0H639V340H1Z" fill="#090d16"/>
+<path d="M1 0V340M639 0V340" fill="none" stroke="#30384a" stroke-width="1.5"/>
+<path d="M31 1H609" stroke="#2d3347"/>
+<text x="31" y="53" font-size="18" fill="#a78bfa" >02 // SECURITY TRAINING</text>
+<text x="31" y="115" font-size="15" fill="#4ade80" letter-spacing="2">ACTIVE LEARNING PLATFORM</text>
+<text x="30" y="182" font-size="42" font-weight="700" fill="#dce5f3">Try<tspan fill="#4ade80">Hack</tspan>Me</text>
+<text x="31" y="230" font-size="16" fill="#94a3b8" >Cybersecurity &amp; Ethical Hacking</text>
+<circle cx="35" cy="281" r="4" fill="#4ade80" filter="url(#glow)"><animate attributeName="opacity" values="1;.42;1" dur="2.6s" repeatCount="indefinite"/></circle>
+<text x="48" y="286" font-size="15" fill="#4ade80" >TRAINING IN PROGRESS</text>
+<circle cx="514" cy="197" r="86" fill="url(#radar-field)" stroke="#39665d"/>
+<g fill="none" stroke="#39665d" stroke-opacity=".88">
+  <circle cx="514" cy="197" r="57"/><circle cx="514" cy="197" r="30"/>
+  <path d="M428 197h172m-86-86v172m-61-147 122 122m0-122L453 258"/>
+</g>
+<g>
+  <path d="M514 197 599 184A86 86 0 0 1 579 253Z" fill="url(#beam)"/>
+  <path d="M514 197 599 184" stroke="#4ade80" stroke-width="2" filter="url(#glow)"/>
+  <animateTransform attributeName="transform" type="rotate" from="0 514 197" to="360 514 197" dur="5.2s" repeatCount="indefinite"/>
+</g>
+<circle cx="479" cy="156" r="4" fill="#4ade80" filter="url(#glow)"><animate attributeName="opacity" values="1;.42;1" dur="2.1s" repeatCount="indefinite"/></circle><circle cx="555" cy="223" r="4" fill="#4ade80" filter="url(#glow)"><animate attributeName="opacity" values="1;.42;1" dur="3.2s" repeatCount="indefinite"/></circle>
+  </g>
+</svg>

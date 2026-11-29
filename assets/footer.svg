@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="112" viewBox="0 0 640 112" role="img" aria-labelledby="title desc">
+  <title id="title">Build. Break. Understand. Repeat.</title>
+  <desc id="desc">Closing motto.</desc>
+  <defs>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+  </defs>
+  <g font-family="SFMono-Regular, Consolas, Liberation Mono, monospace">
+<path d="M1 0V91Q1 111 21 111H619Q639 111 639 91V0Z" fill="#090d16"/>
+<path d="M1 0V91Q1 111 21 111H619Q639 111 639 91V0" fill="none" stroke="#30384a" stroke-width="1.5"/>
+<path d="M31 28H609" stroke="#2d3347"/>
+<circle r="2.3" fill="#67e8f9" opacity=".64" filter="url(#glow)">
+  <animateMotion path="M31 28H609" dur="6.4s" repeatCount="indefinite"/>
+</circle>
+<text x="320" y="78" font-size="16" fill="#94a3b8" text-anchor="middle">Build. Break. Understand. Repeat.</text>
+<path d="M482 80h9" stroke="#4ade80"><animate attributeName="opacity" values="1;0;1" keyTimes="0;.52;1" calcMode="discrete" dur="1.12s" repeatCount="indefinite"/></path>
+  </g>
+</svg>
