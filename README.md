@@ -1,16 +1,19 @@
-## Hi there 👋
+<img src="assets/header.svg" width="100%" alt="MODExUS — Developer Control Center">
 
-<!--
-**modexusdev/modexusdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Developer Core
 
-Here are some ideas to get you started:
+<img src="assets/developer-core.svg" width="100%" alt="Go, TypeScript, Docker, Linux, Cybersecurity, and Frontend connected to the Developer Core">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Security Training
+
+<a href="https://tryhackme.com/"><img src="assets/tryhackme.svg" width="100%" alt="TryHackMe — Security training and hands-on labs"></a>
+
+## Projects
+
+<a href="https://github.com/modexusdev/workspace"><img src="assets/workspace.svg" width="100%" alt="Workspace — Manage projects, editors, and Docker commands from a Linux terminal."></a>
+
+<a href="https://github.com/modexusdev/gokit"><img src="assets/gokit.svg" width="100%" alt="gokit — Reusable Go helpers for HTTP, logging, configuration, and input validation."></a>
+
+<a href="https://github.com/modexusdev/feedbot"><img src="assets/feedbot.svg" width="100%" alt="Feedbot — Get YouTube updates, weather forecasts, and reminders in Telegram."></a>
+
+<img src="assets/footer.svg" width="100%" alt="Build. Break. Understand. Repeat.">

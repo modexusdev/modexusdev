@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="246" viewBox="0 0 640 246" role="img" aria-labelledby="title desc">
+  <title id="title">TryHackMe</title>
+  <desc id="desc">Security training on TryHackMe. Focus on hands-on labs.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#26354e" stroke-opacity=".42"/>
+    </pattern>
+    <linearGradient id="accent">
+      <stop stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#67e8f9"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="638" height="244" rx="17" fill="#090d16" stroke="#33435d" stroke-width="2"/>
+  <rect x="2" y="2" width="636" height="242" rx="16" fill="url(#grid)"/>
+  <path d="M20 2H156" stroke="url(#accent)" stroke-width="3"/>
+  <g font-family="Consolas, Liberation Mono, monospace">
+    <defs><radialGradient id="beam"><stop stop-color="#4ade80" stop-opacity=".65"/><stop offset="1" stop-color="#4ade80" stop-opacity=".12"/></radialGradient></defs>
+    <rect x="414" y="25" width="202" height="196" rx="14" fill="#0c1b21" stroke="#285243"/>
+    <g fill="none" stroke="#326657">
+      <circle cx="515" cy="123" r="79"/><circle cx="515" cy="123" r="57"/><circle cx="515" cy="123" r="33"/>
+      <path d="M426 123H604M515 34V212M459 67l112 112m0-112L459 179"/>
+    </g>
+    <g>
+      <path d="M515 123 515 44A79 79 0 0 1 581 79Z" fill="url(#beam)"/>
+      <path d="M515 123 581 79" stroke="#4ade80" stroke-width="2"/>
+      <animateTransform attributeName="transform" type="rotate" from="0 515 123" to="360 515 123" dur="5s" repeatCount="indefinite"/>
+    </g>
+    <circle cx="485" cy="145" r="5" fill="#4ade80"><animate attributeName="opacity" values="1;.4;1" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="550" cy="99" r="4" fill="#4ade80"><animate attributeName="opacity" values="1;.4;1" dur="3.5s" repeatCount="indefinite"/></circle>
+    <text x="26" y="58" fill="#4ade80" font-size="22" letter-spacing="2">SECURITY TRAINING</text>
+    <text x="24" y="122" fill="#edf3ff" font-size="53" font-weight="bold">TryHackMe</text>
+    <rect x="25" y="149" width="363" height="49" rx="8" fill="#112622" stroke="#326657"/>
+    <circle cx="46" cy="173" r="5" fill="#4ade80"><animate attributeName="opacity" values="1;.4;1" dur="3s" repeatCount="indefinite"/></circle>
+    <text x="62" y="180" fill="#dcfce7" font-size="18" >Training focus / Hands-on labs</text>
+  </g>
+</svg>

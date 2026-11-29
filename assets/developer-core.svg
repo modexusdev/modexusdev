@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="395" viewBox="0 0 640 395" role="img" aria-labelledby="title desc">
+  <title id="title">Developer Core</title>
+  <desc id="desc">Go, TypeScript, Docker, Linux, Cybersecurity and Frontend are connected to the core.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#26354e" stroke-opacity=".42"/>
+    </pattern>
+    <linearGradient id="accent">
+      <stop stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#67e8f9"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="638" height="393" rx="17" fill="#090d16" stroke="#33435d" stroke-width="2"/>
+  <rect x="2" y="2" width="636" height="391" rx="16" fill="url(#grid)"/>
+  <path d="M20 2H156" stroke="url(#accent)" stroke-width="3"/>
+  <g font-family="Consolas, Liberation Mono, monospace">
+    <text x="25" y="47" fill="#edf3ff" font-size="32" font-weight="bold">Developer Core</text>
+    <path d="M250 122H271V195L296 217" fill="none" stroke="#67e8f9" stroke-width="2" opacity=".55"/>
+    <circle r="4.5" fill="#67e8f9" opacity="0"><set attributeName="opacity" to="1" begin="0.00s"/><animateMotion path="M250 122H271V195L296 217" begin="0.00s" dur="2.30s" repeatCount="indefinite"/></circle>
+    <rect x="24" y="83" width="226" height="78" rx="10" fill="#10192a" stroke="#67e8f9" stroke-opacity=".7"/>
+    <g transform="translate(36 103)" color="#67e8f9"><text x="8" y="26" font-size="26" font-weight="bold" font-style="italic" fill="currentColor">GO</text><path d="M0 12h10M0 18h7M1 24h4" stroke="currentColor" stroke-width="2"/></g>
+    <text x="86" y="130" fill="#edf3ff" font-size="20" font-weight="bold">Go</text>
+    <path d="M390 122H369V195L344 217" fill="none" stroke="#a78bfa" stroke-width="2" opacity=".55"/>
+    <circle r="4.5" fill="#a78bfa" opacity="0"><set attributeName="opacity" to="1" begin="0.22s"/><animateMotion path="M390 122H369V195L344 217" begin="0.22s" dur="2.55s" repeatCount="indefinite"/></circle>
+    <rect x="390" y="83" width="226" height="78" rx="10" fill="#10192a" stroke="#a78bfa" stroke-opacity=".7"/>
+    <g transform="translate(402 103)" color="#a78bfa"><rect x="3" y="3" width="32" height="32" rx="4" fill="currentColor"/><text x="7" y="28" font-size="20" fill="#090d16" font-weight="bold">TS</text></g>
+    <text x="452" y="130" fill="#edf3ff" font-size="20" font-weight="bold">TypeScript</text>
+    <path d="M250 227H279" fill="none" stroke="#a78bfa" stroke-width="2" opacity=".55"/>
+    <circle r="4.5" fill="#a78bfa" opacity="0"><set attributeName="opacity" to="1" begin="0.44s"/><animateMotion path="M250 227H279" begin="0.44s" dur="2.80s" repeatCount="indefinite"/></circle>
+    <rect x="24" y="188" width="226" height="78" rx="10" fill="#10192a" stroke="#a78bfa" stroke-opacity=".7"/>
+    <g transform="translate(36 208)" color="#a78bfa"><path d="M2 19h28q0-6 4-7l2 4 4 1q-2 5-8 5C28 36 6 36 2 19Z" fill="currentColor"/><path d="M5 16h5m2 0h5m2 0h5m2 0h5M12 10h5m2 0h5m2 0h5m-5-6h5" stroke="currentColor" stroke-width="4"/></g>
+    <text x="86" y="235" fill="#edf3ff" font-size="20" font-weight="bold">Docker</text>
+    <path d="M390 227H361" fill="none" stroke="#4ade80" stroke-width="2" opacity=".55"/>
+    <circle r="4.5" fill="#4ade80" opacity="0"><set attributeName="opacity" to="1" begin="0.66s"/><animateMotion path="M390 227H361" begin="0.66s" dur="3.05s" repeatCount="indefinite"/></circle>
+    <rect x="390" y="188" width="226" height="78" rx="10" fill="#10192a" stroke="#4ade80" stroke-opacity=".7"/>
+    <g transform="translate(402 208)" color="#4ade80"><ellipse cx="19" cy="19" rx="12" ry="17" fill="currentColor"/><ellipse cx="19" cy="25" rx="8" ry="9" fill="#090d16"/><path d="m14 15 5-3 5 3-5 3zM5 30l11 3-2 5H4zm28 0-11 3 2 5h10z" fill="#facc78"/><path d="M15 10h1m6 0h1" stroke="#090d16" stroke-width="3"/></g>
+    <text x="452" y="235" fill="#edf3ff" font-size="20" font-weight="bold">Linux</text>
+    <path d="M250 332H271V260L296 237" fill="none" stroke="#4ade80" stroke-width="2" opacity=".55"/>
+    <circle r="4.5" fill="#4ade80" opacity="0"><set attributeName="opacity" to="1" begin="0.88s"/><animateMotion path="M250 332H271V260L296 237" begin="0.88s" dur="3.30s" repeatCount="indefinite"/></circle>
+    <rect x="24" y="293" width="226" height="78" rx="10" fill="#10192a" stroke="#4ade80" stroke-opacity=".7"/>
+    <g transform="translate(36 313)" color="#4ade80"><path d="M19 3 34 9v10q0 10-15 17Q4 29 4 19V9z M12 19l5 5 9-10" fill="none" stroke="currentColor" stroke-width="2.5"/></g>
+    <text x="86" y="340" fill="#edf3ff" font-size="20" font-weight="bold">Cybersecurity</text>
+    <path d="M390 332H369V260L344 237" fill="none" stroke="#67e8f9" stroke-width="2" opacity=".55"/>
+    <circle r="4.5" fill="#67e8f9" opacity="0"><set attributeName="opacity" to="1" begin="1.10s"/><animateMotion path="M390 332H369V260L344 237" begin="1.10s" dur="3.55s" repeatCount="indefinite"/></circle>
+    <rect x="390" y="293" width="226" height="78" rx="10" fill="#10192a" stroke="#67e8f9" stroke-opacity=".7"/>
+    <g transform="translate(402 313)" color="#67e8f9"><rect x="2" y="5" width="34" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M2 12h34m-21 5-6 5 6 5m8-10 6 5-6 5" fill="none" stroke="currentColor" stroke-width="2.5"/></g>
+    <text x="452" y="340" fill="#edf3ff" font-size="20" font-weight="bold">Frontend</text>
+    <circle cx="320" cy="227" r="40" fill="#090d16" stroke="#a78bfa" stroke-width="2"><animate attributeName="opacity" values="1;.4;1" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="320" cy="227" r="33" fill="none" stroke="#67e8f9" stroke-width="2" stroke-dasharray="34 18 7 148"><animateTransform attributeName="transform" type="rotate" from="0 320 227" to="360 320 227" dur="7s" repeatCount="indefinite"/></circle>
+    <text x="320" y="235" fill="#67e8f9" font-size="26" text-anchor="middle" font-weight="bold">M</text>
+  </g>
+</svg>
