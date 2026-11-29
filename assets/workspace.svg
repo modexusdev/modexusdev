@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="190" viewBox="0 0 640 190" role="img" aria-labelledby="title desc">
+  <title id="title">Workspace</title>
+  <desc id="desc">Manage projects, editors and Docker commands from a Linux terminal. Go / Linux. CLI. Open GitHub repository.</desc>
+  <defs>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+  </defs>
+  <g font-family="SFMono-Regular, Consolas, Liberation Mono, monospace">
+<path d="M1 0H639V190H1Z" fill="#090d16"/>
+<path d="M1 0V190M639 0V190" fill="none" stroke="#30384a" stroke-width="1.5"/>
+<path d="M38 0V190" stroke="#394155"/>
+
+<g><text x="62" y="55" font-size="23" fill="#a78bfa" >▣</text><animate attributeName="opacity" values="1;.55;1" dur="2.6s" repeatCount="indefinite"/></g>
+<text x="95" y="55" font-size="27" fill="#dce5f3" font-weight="700">Workspace</text>
+<text x="609" y="51" font-size="14" fill="#a78bfa" text-anchor="end">CLI ↗</text>
+<text x="62" y="98" font-size="18" fill="#94a3b8" >Manage projects, editors and Docker commands</text>
+<text x="62" y="127" font-size="18" fill="#94a3b8" >from a Linux terminal.</text>
+<circle cx="66" cy="154" r="3" fill="#67e8f9"/>
+<text x="79" y="160" fill="#67e8f9" font-size="15">Go<tspan fill="#94a3b8"> / Linux</tspan></text>
+  </g>
+</svg>

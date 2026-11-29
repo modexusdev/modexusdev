@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="122" viewBox="0 0 640 122" role="img" aria-labelledby="title desc">
+  <title id="title">Repositories</title>
+  <desc id="desc">Terminal directory listing. Run ls ~/projects.</desc>
+  <defs>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+  </defs>
+  <g font-family="SFMono-Regular, Consolas, Liberation Mono, monospace">
+<path d="M1 0H639V122H1Z" fill="#090d16"/>
+<path d="M1 0V122M639 0V122" fill="none" stroke="#30384a" stroke-width="1.5"/>
+<path d="M31 1H609" stroke="#2d3347"/>
+<text x="31" y="53" font-size="18" fill="#a78bfa" >03 // REPOSITORIES</text>
+<text x="31" y="106" font-size="18" fill="#4ade80" >$ ls ~/projects</text>
+  </g>
+</svg>
