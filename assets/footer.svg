@@ -1,21 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="113" viewBox="0 0 640 113" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="87" viewBox="0 0 640 87" role="img" aria-labelledby="title desc">
   <title id="title">Build. Break. Understand. Repeat.</title>
-  <desc id="desc">Closing motto</desc>
+  <desc id="desc">Profile motto.</desc>
   <defs>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M24 0H0V24" fill="none" stroke="#26354e" stroke-opacity=".42"/>
-    </pattern>
-    <linearGradient id="accent">
-      <stop stop-color="#a78bfa"/>
-      <stop offset="1" stop-color="#67e8f9"/>
-    </linearGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
   </defs>
-  <rect x="1" y="1" width="638" height="111" rx="17" fill="#090d16" stroke="#33435d" stroke-width="2"/>
-  <rect x="2" y="2" width="636" height="109" rx="16" fill="url(#grid)"/>
-  <path d="M20 2H156" stroke="url(#accent)" stroke-width="3"/>
-  <g font-family="Consolas, Liberation Mono, monospace">
-    <path d="M26 79H614" stroke="#33435d" stroke-width="2"/>
-    <circle r="4.5" fill="#67e8f9" opacity="0"><set attributeName="opacity" to="1" begin="0s"/><animateMotion path="M26 79H614" begin="0s" dur="5s" repeatCount="indefinite"/></circle>
-    <text x="320" y="55" fill="#edf3ff" font-size="27" text-anchor="middle" font-weight="bold">Build. Break. Understand. Repeat.</text>
+  <g font-family="SFMono-Regular, Consolas, Liberation Mono, monospace">
+<rect x="1" y="1" width="638" height="85" rx="16" fill="#090d16" stroke="#30384a"/>
+<path d="M24 23H616" stroke="#30384a"/>
+<circle r="2.8" fill="#67e8f9" filter="url(#glow)">
+  <animateMotion path="M24 23H616" dur="5.8s" repeatCount="indefinite"/>
+</circle>
+<text x="320" y="61" font-size="20" fill="#dce5f3" text-anchor="middle" letter-spacing="1">Build. Break. Understand. Repeat.</text>
+<path d="M546 62h13" stroke="#a78bfa" stroke-width="2"><animate attributeName="opacity" values="1;0;1" keyTimes="0;.52;1" calcMode="discrete" dur="1.12s" repeatCount="indefinite"/></path>
   </g>
 </svg>

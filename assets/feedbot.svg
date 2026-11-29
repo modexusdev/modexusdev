@@ -1,24 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="222" viewBox="0 0 640 222" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="232" height="192" viewBox="0 0 232 192" role="img" aria-labelledby="title desc">
   <title id="title">Feedbot</title>
   <desc id="desc">Get YouTube updates, weather forecasts, and reminders in Telegram.</desc>
   <defs>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M24 0H0V24" fill="none" stroke="#26354e" stroke-opacity=".42"/>
-    </pattern>
-    <linearGradient id="accent">
-      <stop stop-color="#a78bfa"/>
-      <stop offset="1" stop-color="#67e8f9"/>
-    </linearGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+<radialGradient id="ambient" cx="2%" cy="2%" r="86%">
+      <stop stop-color="#4ade80" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#4ade80" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <rect x="1" y="1" width="638" height="220" rx="17" fill="#090d16" stroke="#33435d" stroke-width="2"/>
-  <rect x="2" y="2" width="636" height="218" rx="16" fill="url(#grid)"/>
-  <path d="M20 2H156" stroke="url(#accent)" stroke-width="3"/>
-  <g font-family="Consolas, Liberation Mono, monospace">
-    <text x="25" y="43" fill="#4ade80" font-size="20" letter-spacing="1.5">GO / TELEGRAM BOT</text>
-    <text x="24" y="103" fill="#edf3ff" font-size="50" font-weight="bold">Feedbot</text>
-    <text x="26" y="143" fill="#c3cfe3" font-size="22" >Get YouTube updates, weather</text>
-    <text x="26" y="168" fill="#c3cfe3" font-size="22" >forecasts, and reminders</text>
-    <text x="26" y="193" fill="#c3cfe3" font-size="22" >in Telegram.</text>
-    <g color="#4ade80"><rect x="440" y="25" width="174" height="172" rx="13" fill="#0c1d20" stroke="#285243"/><circle cx="527" cy="110" r="51" fill="none" stroke="currentColor" stroke-opacity=".35"/><path d="m487 107 77-31-16 68-22-18-12 12-5-25zm22 6 43-26-26 39" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></g>
+  <g font-family="SFMono-Regular, Consolas, Liberation Mono, monospace">
+<rect x="1" y="1" width="230" height="190" rx="13" fill="#111522" stroke="#37364d"/>
+<rect x="2" y="2" width="228" height="188" rx="12" fill="url(#ambient)"/>
+<g transform="translate(17 18)"><g fill="none" stroke="#4ade80" stroke-width="2" stroke-linejoin="round"><path d="m1 14 38-12-7 30-12-9-6 6-2-10zm11 5 20-11-12 15"/><animateTransform attributeName="transform" type="translate" values="0 0;2 -3;0 0" dur="3.1s" repeatCount="indefinite"/></g></g>
+<text x="17" y="77" font-size="23" fill="#dce5f3" font-weight="bold">Feedbot</text>
+<text x="17" y="105" font-size="13.2" fill="#94a3b8" >Get YouTube updates,</text><text x="17" y="124" font-size="13.2" fill="#94a3b8" >weather forecasts, and</text><text x="17" y="143" font-size="13.2" fill="#94a3b8" >reminders in Telegram.</text>
+<text x="17" y="171" font-size="13" fill="#4ade80" >AUTOMATION</text>
+<text x="212" y="171" font-size="14" fill="#4ade80" text-anchor="end">↗</text>
   </g>
 </svg>

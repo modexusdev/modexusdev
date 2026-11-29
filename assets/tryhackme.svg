@@ -1,36 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="246" viewBox="0 0 640 246" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="342" viewBox="0 0 640 342" role="img" aria-labelledby="title desc">
   <title id="title">TryHackMe</title>
-  <desc id="desc">Security training on TryHackMe. Focus on hands-on labs.</desc>
+  <desc id="desc">Active Learning Platform. Cybersecurity and Ethical Hacking. Training in progress. View platform.</desc>
   <defs>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M24 0H0V24" fill="none" stroke="#26354e" stroke-opacity=".42"/>
-    </pattern>
-    <linearGradient id="accent">
-      <stop stop-color="#a78bfa"/>
-      <stop offset="1" stop-color="#67e8f9"/>
-    </linearGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+<radialGradient id="ambient" cx="70%" cy="62%" r="86%">
+      <stop stop-color="#4ade80" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#4ade80" stop-opacity="0"/>
+    </radialGradient>
+<clipPath id="card"><rect x="20" y="61" width="600" height="259" rx="15"/></clipPath>
+<radialGradient id="beam"><stop stop-color="#4ade80" stop-opacity=".40"/><stop offset="1" stop-color="#4ade80" stop-opacity=".12"/></radialGradient>
+<linearGradient id="reflection"><stop stop-color="#4ade80" stop-opacity="0"/><stop offset=".5" stop-color="#4ade80" stop-opacity=".09"/><stop offset="1" stop-color="#4ade80" stop-opacity="0"/></linearGradient>
   </defs>
-  <rect x="1" y="1" width="638" height="244" rx="17" fill="#090d16" stroke="#33435d" stroke-width="2"/>
-  <rect x="2" y="2" width="636" height="242" rx="16" fill="url(#grid)"/>
-  <path d="M20 2H156" stroke="url(#accent)" stroke-width="3"/>
-  <g font-family="Consolas, Liberation Mono, monospace">
-    <defs><radialGradient id="beam"><stop stop-color="#4ade80" stop-opacity=".65"/><stop offset="1" stop-color="#4ade80" stop-opacity=".12"/></radialGradient></defs>
-    <rect x="414" y="25" width="202" height="196" rx="14" fill="#0c1b21" stroke="#285243"/>
-    <g fill="none" stroke="#326657">
-      <circle cx="515" cy="123" r="79"/><circle cx="515" cy="123" r="57"/><circle cx="515" cy="123" r="33"/>
-      <path d="M426 123H604M515 34V212M459 67l112 112m0-112L459 179"/>
-    </g>
-    <g>
-      <path d="M515 123 515 44A79 79 0 0 1 581 79Z" fill="url(#beam)"/>
-      <path d="M515 123 581 79" stroke="#4ade80" stroke-width="2"/>
-      <animateTransform attributeName="transform" type="rotate" from="0 515 123" to="360 515 123" dur="5s" repeatCount="indefinite"/>
-    </g>
-    <circle cx="485" cy="145" r="5" fill="#4ade80"><animate attributeName="opacity" values="1;.4;1" dur="2.4s" repeatCount="indefinite"/></circle>
-    <circle cx="550" cy="99" r="4" fill="#4ade80"><animate attributeName="opacity" values="1;.4;1" dur="3.5s" repeatCount="indefinite"/></circle>
-    <text x="26" y="58" fill="#4ade80" font-size="22" letter-spacing="2">SECURITY TRAINING</text>
-    <text x="24" y="122" fill="#edf3ff" font-size="53" font-weight="bold">TryHackMe</text>
-    <rect x="25" y="149" width="363" height="49" rx="8" fill="#112622" stroke="#326657"/>
-    <circle cx="46" cy="173" r="5" fill="#4ade80"><animate attributeName="opacity" values="1;.4;1" dur="3s" repeatCount="indefinite"/></circle>
-    <text x="62" y="180" fill="#dcfce7" font-size="18" >Training focus / Hands-on labs</text>
+  <g font-family="SFMono-Regular, Consolas, Liberation Mono, monospace">
+<rect x="1" y="1" width="638" height="340" rx="16" fill="#090d16" stroke="#30384a"/>
+<text x="21" y="36" font-size="21" fill="#a78bfa" >02 // SECURITY TRAINING</text>
+<rect x="19" y="60" width="602" height="261" rx="16" fill="#111522" stroke="#34564e"/>
+<g clip-path="url(#card)">
+  <rect x="20" y="61" width="600" height="259" fill="url(#ambient)"/>
+</g>
+<g clip-path="url(#card)">
+  <g><path d="M-190 59h92l-124 264h-92Z" fill="url(#reflection)"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0;970 0;970 0" keyTimes="0;.65;1" dur="8s" repeatCount="indefinite"/>
+  </g>
+</g>
+<text x="46" y="107" font-size="16" fill="#4ade80" letter-spacing="2.5">ACTIVE LEARNING PLATFORM</text>
+<text x="44" y="176" font-size="48" font-weight="700" fill="#dce5f3">Try<tspan fill="#4ade80">Hack</tspan>Me</text>
+<text x="46" y="227" font-size="17" fill="#94a3b8" >Cybersecurity &amp; Ethical Hacking</text>
+<g fill="none" stroke="#39665d">
+  <circle cx="516" cy="155" r="69"/><circle cx="516" cy="155" r="46"/><circle cx="516" cy="155" r="23"/>
+  <path d="M447 155h138m-69-69v138"/>
+</g>
+<g>
+  <path d="M516 155 462 198A69 69 0 0 1 451 132Z" fill="url(#beam)"/>
+  <path d="M516 155 462 198" stroke="#4ade80" stroke-width="2" filter="url(#glow)"/>
+  <animateTransform attributeName="transform" type="rotate" from="0 516 155" to="360 516 155" dur="5.2s" repeatCount="indefinite"/>
+</g>
+<circle cx="490" cy="123" r="4" fill="#4ade80" filter="url(#glow)"><animate attributeName="opacity" values="1;.42;1" dur="2.1s" repeatCount="indefinite"/></circle><circle cx="544" cy="180" r="4" fill="#4ade80" filter="url(#glow)"><animate attributeName="opacity" values="1;.42;1" dur="3.2s" repeatCount="indefinite"/></circle>
+<path d="M46 253H594" stroke="#34564e"/>
+<circle cx="49" cy="281" r="4" fill="#4ade80" filter="url(#glow)"><animate attributeName="opacity" values="1;.42;1" dur="2.6s" repeatCount="indefinite"/></circle>
+<text x="63" y="287" font-size="17" fill="#4ade80" >TRAINING IN PROGRESS</text>
+<text x="594" y="287" font-size="16" fill="#94a3b8" text-anchor="end">VIEW PLATFORM ↗</text>
   </g>
 </svg>
